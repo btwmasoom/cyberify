@@ -1,0 +1,2 @@
+[console_scripts]
+python-cyberify = cyberify.cli:app
